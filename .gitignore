@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# CDK
+infra/cdk.out/
+cdk.out/
+
+# Lambda packages assembled by infra/app.py at synth time
+infra/.build/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store

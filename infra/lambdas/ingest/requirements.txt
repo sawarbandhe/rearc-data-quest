@@ -1,0 +1,1 @@
+# No third-party deps: handler uses urllib (stdlib) + boto3 (provided by the Lambda runtime).

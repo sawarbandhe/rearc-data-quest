@@ -1,0 +1,7 @@
+# Local use of the scripts (parts 1 & 2) and the notebook (part 3).
+# The Lambda runtime already ships boto3; the scripts themselves use only the stdlib
+# for HTTP, so boto3 here is just for running them locally against your own bucket.
+boto3>=1.34
+pandas>=2.0
+numpy>=1.24
+jupyter>=1.0
